@@ -1,0 +1,7 @@
+project_id = "lsowfdrwsxvwsxtjdshg"
+
+[functions.analyze-feedback]
+verify_jwt = false
+
+[functions.match-candidates]
+verify_jwt = false
